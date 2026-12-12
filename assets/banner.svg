@@ -1,0 +1,149 @@
+<svg width="1280" height="360" viewBox="0 0 1280 360" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="bannerTitle bannerDesc">
+  <title id="bannerTitle">Emeka — Aspiring AI Engineer</title>
+  <desc id="bannerDesc">A dark navy banner with a neural network illustration. The text reads: Emeka, Aspiring AI Engineer, Building intelligent systems, one model at a time.</desc>
+
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1280" y2="360" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#060A12"/>
+      <stop offset="0.55" stop-color="#0A1120"/>
+      <stop offset="1" stop-color="#0D1526"/>
+    </linearGradient>
+
+    <linearGradient id="accent" x1="80" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#22D3EE"/>
+      <stop offset="0.5" stop-color="#818CF8"/>
+      <stop offset="1" stop-color="#C084FC"/>
+    </linearGradient>
+
+    <linearGradient id="cardStroke" x1="792" y1="58" x2="1192" y2="302" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#22D3EE" stop-opacity="0.45"/>
+      <stop offset="0.5" stop-color="#818CF8" stop-opacity="0.25"/>
+      <stop offset="1" stop-color="#C084FC" stop-opacity="0.4"/>
+    </linearGradient>
+
+    <radialGradient id="cyanGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1030 60) rotate(90) scale(280)">
+      <stop stop-color="#22D3EE" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="violetGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1200 330) rotate(90) scale(240)">
+      <stop stop-color="#8B5CF6" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/>
+    </radialGradient>
+
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" stroke="#94A3B8" stroke-opacity="0.055"/>
+    </pattern>
+  </defs>
+
+  <rect width="1280" height="360" fill="url(#bg)"/>
+  <rect width="1280" height="360" fill="url(#grid)"/>
+  <rect width="1280" height="360" fill="url(#cyanGlow)"/>
+  <rect width="1280" height="360" fill="url(#violetGlow)"/>
+
+  <!-- left accent edge -->
+  <rect x="0" y="0" width="3" height="360" fill="url(#accent)" opacity="0.9"/>
+
+  <!-- identity -->
+  <g font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif">
+    <circle cx="92" cy="69" r="4" fill="#22D3EE"/>
+    <text x="108" y="74" fill="#67E8F9" font-size="12" font-weight="600" letter-spacing="3.2">ASPIRING AI ENGINEER</text>
+    <rect x="88" y="90" width="64" height="2" rx="1" fill="url(#accent)"/>
+
+    <text x="86" y="186" fill="#F8FAFC" font-size="86" font-weight="700" letter-spacing="2">EMEKA</text>
+    <text x="88" y="234" fill="#CBD5E1" font-size="25" font-weight="400" letter-spacing="-0.2">Building intelligent systems, one model at a time.</text>
+    <text x="88" y="286" fill="#64748B" font-size="12.5" font-weight="500" letter-spacing="2.2">ARTIFICIAL INTELLIGENCE  ·  MACHINE LEARNING  ·  DEEP LEARNING</text>
+  </g>
+
+  <!-- neural network card -->
+  <g>
+    <rect x="792" y="58" width="400" height="244" rx="20" fill="#0A111F"/>
+    <rect x="792.5" y="58.5" width="399" height="243" rx="19.5" stroke="url(#cardStroke)"/>
+
+    <g font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif">
+      <circle cx="814" cy="86" r="2.5" fill="#22D3EE"/>
+      <text x="824" y="90" fill="#475569" font-size="9" font-weight="600" letter-spacing="2.4">NEURAL NETWORK</text>
+    </g>
+
+    <!-- connections: input → hidden -->
+    <g stroke="url(#accent)" stroke-opacity="0.17" stroke-width="1">
+      <path d="M854 125L986 110"/>
+      <path d="M854 125L986 155"/>
+      <path d="M854 125L986 200"/>
+      <path d="M854 125L986 245"/>
+      <path d="M854 170L986 110"/>
+      <path d="M854 170L986 155"/>
+      <path d="M854 170L986 200"/>
+      <path d="M854 170L986 245"/>
+      <path d="M854 215L986 110"/>
+      <path d="M854 215L986 155"/>
+      <path d="M854 215L986 200"/>
+      <path d="M854 215L986 245"/>
+      <path d="M854 260L986 110"/>
+      <path d="M854 260L986 155"/>
+      <path d="M854 260L986 200"/>
+      <path d="M854 260L986 245"/>
+    </g>
+
+    <!-- connections: hidden → output -->
+    <g stroke="#C084FC" stroke-opacity="0.2" stroke-width="1">
+      <path d="M998 110L1130 135"/>
+      <path d="M998 110L1130 185"/>
+      <path d="M998 110L1130 235"/>
+      <path d="M998 155L1130 135"/>
+      <path d="M998 155L1130 185"/>
+      <path d="M998 155L1130 235"/>
+      <path d="M998 200L1130 135"/>
+      <path d="M998 200L1130 185"/>
+      <path d="M998 200L1130 235"/>
+      <path d="M998 245L1130 135"/>
+      <path d="M998 245L1130 185"/>
+      <path d="M998 245L1130 235"/>
+    </g>
+
+    <!-- input nodes -->
+    <g>
+      <circle cx="848" cy="125" r="6" fill="#0B1220" stroke="#22D3EE" stroke-opacity="0.85"/>
+      <circle cx="848" cy="125" r="2" fill="#22D3EE"/>
+      <circle cx="848" cy="170" r="6" fill="#0B1220" stroke="#22D3EE" stroke-opacity="0.85"/>
+      <circle cx="848" cy="170" r="2" fill="#22D3EE"/>
+      <circle cx="848" cy="215" r="6" fill="#0B1220" stroke="#22D3EE" stroke-opacity="0.85"/>
+      <circle cx="848" cy="215" r="2" fill="#22D3EE"/>
+      <circle cx="848" cy="260" r="6" fill="#0B1220" stroke="#22D3EE" stroke-opacity="0.85"/>
+      <circle cx="848" cy="260" r="2" fill="#22D3EE"/>
+    </g>
+
+    <!-- hidden nodes -->
+    <g>
+      <circle cx="992" cy="110" r="6.5" fill="#0B1220" stroke="#818CF8" stroke-opacity="0.9"/>
+      <circle cx="992" cy="110" r="2.2" fill="#818CF8"/>
+      <circle cx="992" cy="155" r="6.5" fill="#0B1220" stroke="#818CF8" stroke-opacity="0.9"/>
+      <circle cx="992" cy="155" r="2.2" fill="#818CF8"/>
+      <circle cx="992" cy="200" r="6.5" fill="#0B1220" stroke="#818CF8" stroke-opacity="0.9"/>
+      <circle cx="992" cy="200" r="2.2" fill="#818CF8"/>
+      <circle cx="992" cy="245" r="6.5" fill="#0B1220" stroke="#818CF8" stroke-opacity="0.9"/>
+      <circle cx="992" cy="245" r="2.2" fill="#818CF8"/>
+    </g>
+
+    <!-- output nodes -->
+    <g>
+      <circle cx="1136" cy="135" r="8" fill="#0B1220" stroke="#C084FC" stroke-opacity="0.95"/>
+      <circle cx="1136" cy="135" r="2.8" fill="#C084FC"/>
+      <circle cx="1136" cy="185" r="8" fill="#0B1220" stroke="#C084FC" stroke-opacity="0.95"/>
+      <circle cx="1136" cy="185" r="2.8" fill="#C084FC"/>
+      <circle cx="1136" cy="235" r="8" fill="#0B1220" stroke="#C084FC" stroke-opacity="0.95"/>
+      <circle cx="1136" cy="235" r="2.8" fill="#C084FC"/>
+    </g>
+    <circle cx="1136" cy="185" r="24" fill="#8B5CF6" opacity="0.08"/>
+
+    <!-- layer labels -->
+    <g font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" fill="#334155" font-size="8" font-weight="600" letter-spacing="1.6">
+      <text x="848" y="286" text-anchor="middle">INPUT</text>
+      <text x="992" y="286" text-anchor="middle">HIDDEN</text>
+      <text x="1136" y="286" text-anchor="middle">OUTPUT</text>
+    </g>
+  </g>
+
+  <!-- bottom edge -->
+  <rect x="0" y="359" width="1280" height="1" fill="url(#accent)" opacity="0.55"/>
+</svg>

@@ -1,0 +1,14 @@
+<svg width="1200" height="24" viewBox="0 0 1200 24" fill="none" xmlns="http://www.w3.org/2000/svg" role="presentation">
+  <defs>
+    <linearGradient id="dividerFade" x1="0" y1="12" x2="1200" y2="12" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#22D3EE" stop-opacity="0"/>
+      <stop offset="0.35" stop-color="#22D3EE" stop-opacity="0.55"/>
+      <stop offset="0.5" stop-color="#818CF8" stop-opacity="0.95"/>
+      <stop offset="0.65" stop-color="#C084FC" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#C084FC" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <path d="M0 12H588" stroke="url(#dividerFade)" stroke-width="1.2"/>
+  <path d="M612 12H1200" stroke="url(#dividerFade)" stroke-width="1.2"/>
+  <path d="M600 6L606 12L600 18L594 12Z" fill="#818CF8"/>
+</svg>

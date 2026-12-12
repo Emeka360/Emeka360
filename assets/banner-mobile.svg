@@ -1,0 +1,125 @@
+<svg width="440" height="380" viewBox="0 0 440 380" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="mobileBannerTitle mobileBannerDesc">
+  <title id="mobileBannerTitle">Emeka — Aspiring AI Engineer</title>
+  <desc id="mobileBannerDesc">A compact dark banner with a neural network illustration. The text reads: Emeka, Aspiring AI Engineer, Building intelligent systems, one model at a time.</desc>
+
+  <defs>
+    <linearGradient id="mobileBg" x1="0" y1="0" x2="440" y2="380" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#060A12"/>
+      <stop offset="0.55" stop-color="#0A1120"/>
+      <stop offset="1" stop-color="#0D1526"/>
+    </linearGradient>
+
+    <linearGradient id="mobileAccent" x1="28" y1="0" x2="412" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#22D3EE"/>
+      <stop offset="0.5" stop-color="#818CF8"/>
+      <stop offset="1" stop-color="#C084FC"/>
+    </linearGradient>
+
+    <linearGradient id="mobileCardStroke" x1="28" y1="262" x2="412" y2="366" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#22D3EE" stop-opacity="0.45"/>
+      <stop offset="0.5" stop-color="#818CF8" stop-opacity="0.25"/>
+      <stop offset="1" stop-color="#C084FC" stop-opacity="0.4"/>
+    </linearGradient>
+
+    <radialGradient id="mobileCyan" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(360 20) rotate(90) scale(210)">
+      <stop stop-color="#22D3EE" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="mobileViolet" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(430 360) rotate(90) scale(170)">
+      <stop stop-color="#8B5CF6" stop-opacity="0.15"/>
+      <stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/>
+    </radialGradient>
+
+    <pattern id="mobileGrid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" stroke="#94A3B8" stroke-opacity="0.055"/>
+    </pattern>
+  </defs>
+
+  <rect width="440" height="380" fill="url(#mobileBg)"/>
+  <rect width="440" height="380" fill="url(#mobileGrid)"/>
+  <rect width="440" height="380" fill="url(#mobileCyan)"/>
+  <rect width="440" height="380" fill="url(#mobileViolet)"/>
+  <rect x="0" y="0" width="3" height="380" fill="url(#mobileAccent)" opacity="0.9"/>
+
+  <g font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif">
+    <circle cx="32" cy="40" r="3.5" fill="#22D3EE"/>
+    <text x="46" y="45" fill="#67E8F9" font-size="10" font-weight="600" letter-spacing="2.4">ASPIRING AI ENGINEER</text>
+    <rect x="28" y="59" width="48" height="2" rx="1" fill="url(#mobileAccent)"/>
+
+    <text x="26" y="132" fill="#F8FAFC" font-size="62" font-weight="700" letter-spacing="1.5">EMEKA</text>
+    <text x="28" y="174" fill="#CBD5E1" font-size="19" font-weight="400">Building intelligent systems,</text>
+    <text x="28" y="200" fill="#CBD5E1" font-size="19" font-weight="400">one model at a time.</text>
+    <text x="28" y="236" fill="#64748B" font-size="9" font-weight="500" letter-spacing="1.6">AI · MACHINE LEARNING · DEEP LEARNING</text>
+  </g>
+
+  <g>
+    <rect x="28" y="262" width="384" height="104" rx="12" fill="#0A111F"/>
+    <rect x="28.5" y="262.5" width="383" height="103" rx="11.5" stroke="url(#mobileCardStroke)"/>
+
+    <g font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif">
+      <circle cx="44" cy="280" r="2.2" fill="#22D3EE"/>
+      <text x="52" y="283" fill="#475569" font-size="8" font-weight="600" letter-spacing="2">NEURAL NETWORK</text>
+    </g>
+
+    <g stroke="url(#mobileAccent)" stroke-opacity="0.18" stroke-width="1">
+      <path d="M94 302L208 298"/>
+      <path d="M94 302L208 320"/>
+      <path d="M94 302L208 342"/>
+      <path d="M94 324L208 298"/>
+      <path d="M94 324L208 320"/>
+      <path d="M94 324L208 342"/>
+      <path d="M94 346L208 298"/>
+      <path d="M94 346L208 320"/>
+      <path d="M94 346L208 342"/>
+    </g>
+
+    <g stroke="#C084FC" stroke-opacity="0.2" stroke-width="1">
+      <path d="M220 298L340 302"/>
+      <path d="M220 298L340 324"/>
+      <path d="M220 298L340 346"/>
+      <path d="M220 320L340 302"/>
+      <path d="M220 320L340 324"/>
+      <path d="M220 320L340 346"/>
+      <path d="M220 342L340 302"/>
+      <path d="M220 342L340 324"/>
+      <path d="M220 342L340 346"/>
+    </g>
+
+    <g>
+      <circle cx="88" cy="302" r="5" fill="#0B1220" stroke="#22D3EE" stroke-opacity="0.85"/>
+      <circle cx="88" cy="302" r="1.7" fill="#22D3EE"/>
+      <circle cx="88" cy="324" r="5" fill="#0B1220" stroke="#22D3EE" stroke-opacity="0.85"/>
+      <circle cx="88" cy="324" r="1.7" fill="#22D3EE"/>
+      <circle cx="88" cy="346" r="5" fill="#0B1220" stroke="#22D3EE" stroke-opacity="0.85"/>
+      <circle cx="88" cy="346" r="1.7" fill="#22D3EE"/>
+    </g>
+
+    <g>
+      <circle cx="214" cy="298" r="5.5" fill="#0B1220" stroke="#818CF8" stroke-opacity="0.9"/>
+      <circle cx="214" cy="298" r="1.9" fill="#818CF8"/>
+      <circle cx="214" cy="320" r="5.5" fill="#0B1220" stroke="#818CF8" stroke-opacity="0.9"/>
+      <circle cx="214" cy="320" r="1.9" fill="#818CF8"/>
+      <circle cx="214" cy="342" r="5.5" fill="#0B1220" stroke="#818CF8" stroke-opacity="0.9"/>
+      <circle cx="214" cy="342" r="1.9" fill="#818CF8"/>
+    </g>
+
+    <g>
+      <circle cx="346" cy="302" r="6.5" fill="#0B1220" stroke="#C084FC" stroke-opacity="0.95"/>
+      <circle cx="346" cy="302" r="2.3" fill="#C084FC"/>
+      <circle cx="346" cy="324" r="6.5" fill="#0B1220" stroke="#C084FC" stroke-opacity="0.95"/>
+      <circle cx="346" cy="324" r="2.3" fill="#C084FC"/>
+      <circle cx="346" cy="346" r="6.5" fill="#0B1220" stroke="#C084FC" stroke-opacity="0.95"/>
+      <circle cx="346" cy="346" r="2.3" fill="#C084FC"/>
+    </g>
+    <circle cx="346" cy="324" r="18" fill="#8B5CF6" opacity="0.08"/>
+
+    <g font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" fill="#334155" font-size="6.2" font-weight="600" letter-spacing="1.1">
+      <text x="88" y="359" text-anchor="middle">INPUT</text>
+      <text x="214" y="359" text-anchor="middle">HIDDEN</text>
+      <text x="346" y="359" text-anchor="middle">OUTPUT</text>
+    </g>
+  </g>
+
+  <rect x="0" y="379" width="440" height="1" fill="url(#mobileAccent)" opacity="0.55"/>
+</svg>
