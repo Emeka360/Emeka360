@@ -150,7 +150,9 @@ I'm open to learning opportunities, collaboration, and conversations about AI. I
   <a href="mailto:ononubakuemeka@gmail.com">
     <img src="https://img.shields.io/badge/Email-ononubakuemeka%40gmail.com-EA4335?style=flat-square&amp;logo=gmail&amp;logoColor=white&amp;labelColor=0B1120" alt="Email: ononubakuemeka@gmail.com" />
   </a>
-  <img src="https://img.shields.io/badge/Portfolio-add%20your%20site-0F172A?style=flat-square&amp;logo=googlechrome&amp;logoColor=22D3EE&amp;labelColor=0B1120" alt="Portfolio placeholder — add your website" />
+  <a href="https://emeka360.github.io/">
+    <img src="https://img.shields.io/badge/Portfolio-emeka360.github.io-0F172A?style=flat-square&amp;logo=googlechrome&amp;logoColor=22D3EE&amp;labelColor=0B1120" alt="Portfolio: emeka360.github.io" />
+  </a>
 </p>
 
 <img src="assets/divider.svg" width="100%" alt="" />
@@ -161,7 +163,6 @@ I'm open to learning opportunities, collaboration, and conversations about AI. I
 
 <!--
   Maintenance notes:
-  - Replace the Portfolio placeholder badge with a real link when available.
   - Desktop banner: assets/banner.svg · Mobile banner: assets/banner-mobile.svg
   - Section divider: assets/divider.svg
   - Live stats use the GitHub username Emeka360 and update automatically.
