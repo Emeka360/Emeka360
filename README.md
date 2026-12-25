@@ -144,7 +144,9 @@ I'm open to learning opportunities, collaboration, and conversations about AI. I
   <a href="https://github.com/Emeka360">
     <img src="https://img.shields.io/badge/GitHub-Emeka360-181717?style=flat-square&amp;logo=github&amp;logoColor=white&amp;labelColor=0B1120" alt="GitHub: Emeka360" />
   </a>
-  <img src="https://img.shields.io/badge/LinkedIn-add%20your%20link-0A66C2?style=flat-square&amp;logo=linkedin&amp;logoColor=white&amp;labelColor=0B1120" alt="LinkedIn placeholder — add your profile link" />
+  <a href="https://www.linkedin.com/in/emeka-ononubaku-06b4aa445">
+    <img src="https://img.shields.io/badge/LinkedIn-Emeka%20Ononubaku-0A66C2?style=flat-square&amp;logo=linkedin&amp;logoColor=white&amp;labelColor=0B1120" alt="LinkedIn: Emeka Ononubaku" />
+  </a>
   <img src="https://img.shields.io/badge/Email-add%20your%20email-EA4335?style=flat-square&amp;logo=gmail&amp;logoColor=white&amp;labelColor=0B1120" alt="Email placeholder — add your email address" />
   <img src="https://img.shields.io/badge/Portfolio-add%20your%20site-0F172A?style=flat-square&amp;logo=googlechrome&amp;logoColor=22D3EE&amp;labelColor=0B1120" alt="Portfolio placeholder — add your website" />
 </p>
@@ -157,7 +159,7 @@ I'm open to learning opportunities, collaboration, and conversations about AI. I
 
 <!--
   Maintenance notes:
-  - Replace the LinkedIn, Email, and Portfolio placeholder badges with real links when available.
+  - Replace the Email and Portfolio placeholder badges with real links when available.
   - Desktop banner: assets/banner.svg · Mobile banner: assets/banner-mobile.svg
   - Section divider: assets/divider.svg
   - Live stats use the GitHub username Emeka360 and update automatically.
